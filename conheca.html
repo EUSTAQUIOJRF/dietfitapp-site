@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conheça o DIET &amp; FIT · Treino e dieta por IA</title>
+<meta name="description" content="Dieta e treino montados por IA no mesmo app, conversando entre si. Teste 7 dias grátis: nada é cobrado hoje e você cancela quando quiser.">
+<meta property="og:title" content="DIET &amp; FIT · Treino e dieta por IA no mesmo app">
+<meta property="og:description" content="Veja como funcionam o DIET, o FIT e a integração entre os dois. 7 dias grátis, sem compromisso.">
+<meta property="og:image" content="https://dietfitapp.com.br/img/og.jpg">
+<meta property="og:url" content="https://dietfitapp.com.br/conheca">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0D11">
+<meta name="apple-itunes-app" content="app-id=6833208780">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0D11;--card:#171A20;--line:#2A2F38;--text:#F2F3F5;--soft:#C3C7CF;--muted:#8C929D;--fit:#C6F432;--diet:#FF6B4A}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg);scroll-behavior:smooth}
+body{color:var(--text);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  background:radial-gradient(700px 600px at 0% 8%,rgba(198,244,50,.11),transparent 70%),radial-gradient(700px 600px at 100% 0%,rgba(255,107,74,.15),transparent 70%),var(--bg);
+  padding:max(22px,env(safe-area-inset-top)) 16px calc(110px + env(safe-area-inset-bottom))}
+.wrap{max-width:560px;margin:0 auto}
+h1,h2,h3,.brand,.big{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.5px}
+.brand{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:26px;color:var(--text);text-decoration:none}
+.brand span,.coral{color:var(--diet)}.lime{color:var(--fit)}
+.hero{text-align:center;padding-top:26px}
+h1{font-size:40px;line-height:1.02;letter-spacing:-1.6px;margin-top:22px}
+.sub{color:var(--soft);margin-top:12px;font-size:17px}
+.price{display:inline-block;margin-top:16px;padding:7px 16px;border-radius:999px;background:rgba(198,244,50,.12);color:var(--fit);font-weight:600;font-size:14px}
+.nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:20px}
+.nav a{padding:8px 14px;border-radius:999px;border:1px solid var(--line);color:var(--soft);text-decoration:none;font-size:14px;font-weight:600}
+.phones{position:relative;height:330px;margin:26px auto 0;max-width:360px}
+.phones img{position:absolute;top:0;width:148px;border-radius:22px;border:5px solid #1B1F26;box-shadow:0 0 0 2px var(--line),0 24px 60px rgba(0,0,0,.6)}
+.phones .a{left:calc(50% - 150px);transform:rotate(-7deg);top:14px}.phones .b{left:calc(50% + 2px);transform:rotate(6deg)}
+section{margin-top:56px;scroll-margin-top:16px}
+.kicker{font:700 13px/1 "Space Grotesk",Inter,sans-serif;letter-spacing:3px;text-transform:uppercase}
+h2{font-size:32px;line-height:1.05;letter-spacing:-1.2px;margin-top:10px}
+.lead{color:var(--soft);margin-top:10px}
+.feats{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.feats li{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:13px 15px}
+.feats li .ic{flex:none;width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px}
+.feats b{display:block;color:var(--text);font-size:15.5px}
+.feats span.t{color:var(--soft);font-size:14.5px;line-height:1.45}
+.diet .kicker{color:var(--diet)}.diet .ic{background:rgba(255,107,74,.14)}
+.fit .kicker{color:var(--fit)}.fit .ic{background:rgba(198,244,50,.13)}
+.int .kicker{color:var(--text)}.int .ic{background:rgba(255,255,255,.07)}
+.shots{display:flex;gap:12px;justify-content:center;margin-top:22px}
+.shots figure{flex:1;max-width:200px;text-align:center}
+.shots img{width:100%;border-radius:20px;border:4px solid #1B1F26;box-shadow:0 0 0 1.5px var(--line),0 18px 40px rgba(0,0,0,.5)}
+.shots figcaption{color:var(--muted);font-size:13px;margin-top:8px;line-height:1.35}
+.flow{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:20px;font:700 16px "Space Grotesk",Inter,sans-serif}
+.flow .chip{padding:9px 16px;border-radius:999px;color:#0B0D11}
+.flow .arr{color:var(--muted);font-size:20px}
+.trial{margin-top:56px;border-radius:24px;padding:24px 20px;background:linear-gradient(160deg,rgba(198,244,50,.12),rgba(198,244,50,.03));border:1.5px solid rgba(198,244,50,.35)}
+.trial h2{margin-top:8px}
+.steps{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px;counter-reset:s}
+.steps li{display:flex;gap:12px;align-items:flex-start}
+.steps li::before{counter-increment:s;content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--fit);color:#0B0D11;font:700 16px/30px "Space Grotesk",Inter,sans-serif;text-align:center}
+.steps b{display:block}.steps span{color:var(--soft);font-size:14.5px}
+.zero{display:flex;gap:10px;margin-top:18px}
+.zero div{flex:1;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center}
+.zero .big{font-size:28px;font-weight:700;letter-spacing:-1px}
+.zero small{display:block;color:var(--muted);font-size:12.5px;line-height:1.3;margin-top:2px}
+.plans{display:grid;gap:10px;margin-top:18px}
+.plan{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:13px 16px}
+.plan.best{border-color:var(--fit)}
+.plan b{font-family:"Space Grotesk",Inter,sans-serif;font-size:17px}
+.plan small{display:block;color:var(--muted);font-size:13px}
+.plan .p{font:700 20px "Space Grotesk",Inter,sans-serif;text-align:right;white-space:nowrap;margin-left:12px}
+.plan .p small{text-align:right}
+.note{color:var(--muted);font-size:13px;margin-top:12px;line-height:1.5}
+.final{text-align:center;margin-top:56px}
+.btns{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+.btn{display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:18px;text-decoration:none;color:var(--text);background:var(--card);border:1.5px solid var(--line);text-align:left}
+.btn small{display:block;color:var(--muted);font-size:13px;line-height:1.2}
+.btn b{display:block;font:700 21px/1.2 "Space Grotesk",Inter,sans-serif;letter-spacing:-.3px}
+.btn .go{margin-left:auto;font-size:22px;color:var(--muted)}
+.btn.main{background:var(--fit);border-color:var(--fit);color:#0B0D11}.btn.main small,.btn.main .go{color:#2C3410}
+.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(11,13,17,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;justify-content:center;transform:translateY(110%);transition:transform .25s}
+.sticky.show{transform:none}
+.sticky a{width:100%;max-width:560px;display:block;text-align:center;padding:14px;border-radius:16px;background:var(--fit);color:#0B0D11;text-decoration:none;font:700 18px "Space Grotesk",Inter,sans-serif}
+.sticky a small{display:block;font:600 12px Inter,sans-serif;opacity:.75}
+footer{margin-top:36px;text-align:center;color:var(--muted);font-size:13px;line-height:1.6}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <a class="brand" href="./"><svg width="36" height="36" viewBox="0 0 120 120" aria-hidden="true"><circle cx="40" cy="78" r="20" fill="none" stroke="#FF6B4A" stroke-width="13"/><path d="M66 100 L66 44 Q66 22 90 22" fill="none" stroke="#F2F3F5" stroke-width="13" stroke-linecap="round"/><line x1="66" y1="56" x2="92" y2="56" stroke="#C6F432" stroke-width="13" stroke-linecap="round"/></svg>diet<span>&amp;</span>fit</a>
+  <h1>Treino e dieta<br><span class="lime">por IA</span>, no mesmo app</h1>
+  <p class="sub">O DIET cuida do que você come. O FIT cuida do seu treino. E os dois conversam entre si.</p>
+  <span class="price">7 dias grátis · nada é cobrado hoje</span>
+  <nav class="nav"><a href="#diet">🥗 DIET</a><a href="#fit">🏋️ FIT</a><a href="#integracao">🔗 Integração</a><a href="#teste">✅ Teste grátis</a></nav>
+  <div class="phones" aria-hidden="true"><img class="a" src="img/app-diet.jpg" alt=""><img class="b" src="img/app-fit.jpg" alt=""></div>
+</header>
+
+<section id="diet" class="diet">
+  <div class="kicker">Módulo DIET</div>
+  <h2>Sua dieta, com o que <span class="coral">você gosta</span> de comer</h2>
+  <p class="lead">Conte seu objetivo, sua rotina e suas preferências. O app monta o plano e acompanha seu dia, refeição por refeição.</p>
+  <ul class="feats">
+    <li><span class="ic">🤖</span><span><b>Dieta montada por IA</b><span class="t">Pelo seu objetivo, horários, restrições e alimentos que você gosta. Ou monte a sua, ou cadastre a do seu nutricionista.</span></span></li>
+    <li><span class="ic">✅</span><span><b>Marque o que comeu</b><span class="t">Um toque em "Comi" em cada refeição. Comeu outra coisa? Ajuste a quantidade ou acrescente o alimento.</span></span></li>
+    <li><span class="ic">🔁</span><span><b>Trocas equivalentes</b><span class="t">Não tem o alimento em casa? Troque por outro com as mesmas calorias, já com a quantidade certa.</span></span></li>
+    <li><span class="ic">📊</span><span><b>Calorias e macros do dia</b><span class="t">Proteína, carboidrato e gordura em tempo real, com base na tabela TACO de alimentos brasileiros.</span></span></li>
+    <li><span class="ic">🛒</span><span><b>Lista de compras</b><span class="t">Gerada a partir da sua dieta, para quantos dias você quiser, já com as quantidades de compra.</span></span></li>
+  </ul>
+  <div class="shots">
+    <figure><img src="img/diet-plano.jpg" alt="Plano da dieta com as refeições do dia" loading="lazy"><figcaption>Refeições do dia e o botão "Comi"</figcaption></figure>
+    <figure><img src="img/diet-qtd.jpg" alt="Ajuste de quantidade de um alimento" loading="lazy"><figcaption>Ajuste de quantidade: as calorias mudam na hora</figcaption></figure>
+  </div>
+</section>
+
+<section id="fit" class="fit">
+  <div class="kicker">Módulo FIT</div>
+  <h2>Seu treino de musculação, <span class="lime">montado por IA</span></h2>
+  <p class="lead">Diga seu objetivo, nível, onde treina e quanto tempo tem. O treino vem dividido em A, B, C… e evolui com você.</p>
+  <ul class="feats">
+    <li><span class="ic">🤖</span><span><b>Treino montado por IA</b><span class="t">Para academia ou casa, respeitando suas limitações. Ou monte o seu, ou cadastre o do seu personal.</span></span></li>
+    <li><span class="ic">🔄</span><span><b>Troque o exercício na hora</b><span class="t">Aparelho ocupado? Escolha outro exercício pelo local, nível e equipamento.</span></span></li>
+    <li><span class="ic">🏋️</span><span><b>Registro de séries e cargas</b><span class="t">Anote o peso de cada série. Na próxima vez, o app mostra o que você fez e sugere quando aumentar a carga.</span></span></li>
+    <li><span class="ic">⏱️</span><span><b>Descanso cronometrado</b><span class="t">Marcou a série, o descanso começa a contar, com aviso quando acabar.</span></span></li>
+    <li><span class="ic">🎥</span><span><b>Exercícios com demonstração</b><span class="t">Imagem e vídeo de como fazer cada movimento, além de cardio, histórico e dias de descanso.</span></span></li>
+  </ul>
+  <div class="shots">
+    <figure><img src="img/fit-treino.jpg" alt="Treino com séries, cargas e descanso" loading="lazy"><figcaption>Séries, cargas e o descanso contando</figcaption></figure>
+    <figure><img src="img/fit-troca.jpg" alt="Exercício trocado no treino" loading="lazy"><figcaption>Exercício trocado em dois toques</figcaption></figure>
+  </div>
+</section>
+
+<section id="integracao" class="int">
+  <div class="kicker">Integração</div>
+  <h2>Os dois <span class="coral">conversam</span> entre si</h2>
+  <p class="lead">É aqui que o DIET&amp;FIT é diferente de usar dois apps separados.</p>
+  <div class="flow"><span class="chip" style="background:var(--diet)">🥗 DIET</span><span class="arr">⇄</span><span class="chip" style="background:var(--fit)">🏋️ FIT</span></div>
+  <ul class="feats">
+    <li><span class="ic">⚖️</span><span><b>Comeu × gastou, na hora</b><span class="t">As calorias que você marcou no DIET e o gasto do treino do FIT entram juntos no balanço do dia.</span></span></li>
+    <li><span class="ic">🎯</span><span><b>Calorias que se ajustam</b><span class="t">Se o seu peso parar de mudar por 2 a 3 semanas, o app ajusta as calorias da dieta da IA e te avisa.</span></span></li>
+    <li><span class="ic">🧠</span><span><b>A IA aprende com você</b><span class="t">Ao gerar um plano novo, a IA considera sua evolução: medidas, cargas, frequência dos treinos e o que você comeu.</span></span></li>
+    <li><span class="ic">📈</span><span><b>Uma evolução só</b><span class="t">Peso, medidas, gráficos e fotos de antes e depois no mesmo lugar. As fotos ficam só no seu celular.</span></span></li>
+  </ul>
+  <div class="shots">
+    <figure><img src="img/balanco.jpg" alt="Balanço do dia: ingerido e gasto" loading="lazy"><figcaption>Balanço do dia: ingeridas × gastas</figcaption></figure>
+    <figure><img src="img/evolucao.jpg" alt="Gráfico de evolução do peso" loading="lazy"><figcaption>Sua evolução, semana a semana</figcaption></figure>
+  </div>
+</section>
+
+<section id="teste" class="trial">
+  <div class="kicker lime">Teste grátis</div>
+  <h2>Assine sem medo: <span class="lime">7 dias grátis</span></h2>
+  <ol class="steps">
+    <li><span><b>Assine e ganhe 7 dias grátis</b><span>Nada é cobrado na hora. A cobrança só acontece no 8º dia, se você não cancelar.</span></span></li>
+    <li><span><b>Use tudo à vontade</b><span>Treino e dieta por IA, registros, balanço e evolução, sem limite de recursos.</span></span></li>
+    <li><span><b>Não gostou? Cancele em dois toques</b><span>No app: Configurações › Assinatura › Gerenciar ou cancelar na loja. Cancelando dentro dos 7 dias, você não paga nada e continua usando até o fim do teste.</span></span></li>
+    <li><span><b>Gostou? A assinatura começa</b><span>Por menos de R$1 por dia no Combo, e você cancela quando quiser.</span></span></li>
+  </ol>
+  <div class="zero">
+    <div><span class="big lime">R$ 0</span><small>cobrado hoje</small></div>
+    <div><span class="big">7 dias</span><small>para testar tudo</small></div>
+    <div><span class="big coral">2 toques</span><small>para cancelar</small></div>
+  </div>
+  <div class="plans">
+    <div class="plan best"><span><b>Combo FIT + DIET</b><small>tudo, integrado · menos de R$1/dia</small></span><span class="p">R$ 24,90<small>/mês</small></span></div>
+    <div class="plan"><span><b>Só FIT</b><small>treinos</small></span><span class="p">R$ 14,90<small>/mês</small></span></div>
+    <div class="plan"><span><b>Só DIET</b><small>dieta</small></span><span class="p">R$ 14,90<small>/mês</small></span></div>
+  </div>
+  <p class="note">No plano anual você economiza 16%. A cobrança e o cancelamento são feitos pela App Store ou pelo Google Play, com a segurança da loja. O teste grátis vale uma vez por conta da loja.</p>
+</section>
+
+<section class="final" id="baixar">
+  <h2>Comece hoje, <span class="lime">de graça</span></h2>
+  <p class="lead">Baixe, crie sua conta e monte seu treino e sua dieta em minutos.</p>
+  <div class="btns">
+    <a class="btn" id="ios" href="https://apps.apple.com/app/id6833208780">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><line x1="10.5" y1="18.5" x2="13.5" y2="18.5"/></svg>
+      <span><small>iPhone · Baixar na</small><b>App Store</b></span><span class="go">›</span>
+    </a>
+    <a class="btn" id="android" href="https://play.google.com/store/apps/details?id=br.com.dietfitapp">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l12 8-12 8z"/></svg>
+      <span><small>Android · Disponível no</small><b>Google Play</b></span><span class="go">›</span>
+    </a>
+  </div>
+</section>
+
+<footer>
+  Os planos da IA são sugestões e não substituem nutricionista, médico ou educador físico. App para maiores de 18 anos.<br>
+  <a href="ajuda.html">Ajuda</a> · <a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos de Uso</a><br>contato@dietfitapp.com.br
+</footer>
+</div>
+
+<div class="sticky" id="sticky"><a id="stickyBtn" href="#baixar">Baixar grátis<small>7 dias grátis · nada é cobrado hoje</small></a></div>
+
+<script>
+(function () {
+  var ua = navigator.userAgent || '';
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  var b = document.getElementById(ios ? 'ios' : android ? 'android' : '');
+  var s = document.getElementById('stickyBtn');
+  if (b) { b.classList.add('main'); b.parentNode.insertBefore(b, b.parentNode.firstChild); s.href = b.href; }
+  // barra fixa aparece depois do topo e some no fim, onde já estão os botões
+  var sticky = document.getElementById('sticky'), fin = document.getElementById('baixar');
+  function upd() { var y = window.scrollY, fy = fin.getBoundingClientRect().top; sticky.classList.toggle('show', y > 420 && fy > window.innerHeight * 0.6); }
+  window.addEventListener('scroll', upd, { passive: true }); upd();
+})();
+</script>
+</body>
+</html>
